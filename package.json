@@ -12,7 +12,7 @@
     "@vercel/edge": "^1.0.1",
     "@vercel/edge-config": "^0.2.1",
     "@vercel/og": "^0.5.11",
-    "vue": "^3.3.4",
+    "vue": "^3.5.48",
     "vue-i18n": "^11.4.22",
     "vue-router": "^4.2.4"
   },
